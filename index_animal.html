@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Clase Animal</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+    <h1>Clase: Animal </h1>
+    <p>Demostración de una Clase Padre.</p>
+    
+    <div id="resultados">
+        <div class="resultado-item">
+            <h3>Clase: Animal</h3>
+            <p><strong>Objeto:</strong> ${miMono.nombre}</p>
+            <p><strong>Método:</strong> ${miMono.comer()}</p>
+        </div>
+    </div>
+    
+    <script src="clases.js"></script>
+    <script>
+        // Esta función actualiza el DOM con los datos de las instancias de JS cargadas.
+        function mostrarClase() {
+            const resultadosDiv = document.getElementById('resultados');
+            // CAMBIAR: miMono.nombre, miMono.comer()
+            resultadosDiv.innerHTML = `
+                <div class="resultado-item">
+                    <h3>Clase: Animal</h3>
+                    <p><strong>Objeto:</strong> ${miMono.nombre}</p>
+                    <p><strong>Método:</strong> ${miMono.comer()}</p>
+                </div>
+            `;
+        }
+        mostrarClase();
+    </script>
+</body>
+</html>

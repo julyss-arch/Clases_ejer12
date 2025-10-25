@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Clase Vehículo y CocheEléctrico</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+    <h1>Clases: Vehiculo (Padre) y CocheElectrico (Hija) </h1>
+    <p>La clase **CocheElectrico** hereda de **Vehiculo**.</p>
+    
+    <div id="resultados">
+        <div class="resultado-item padre">
+            <h3>Clase Padre: Vehiculo</h3>
+            <p><strong>Objeto:</strong> ${miMoto.marca} ${miMoto.modelo}</p>
+            <p><strong>Método:</strong> ${miMoto.arrancar()}</p>
+        </div>
+
+        <div class="resultado-item hija">
+            <h3>Clase Hija: CocheElectrico</h3>
+            <p><strong>Objeto:</strong> ${miCocheElectrico.marca} ${miCocheElectrico.modelo}</p>
+            <p><strong>Métodos:</strong> ${miCocheElectrico.arrancar()} <br> ${miCocheElectrico.cargar()}</p>
+        </div>
+    </div>
+    
+    <script src="clases.js"></script>
+    <script>
+        // Esta función actualiza el DOM con los datos de las instancias de JS cargadas.
+        function mostrarVehiculos() {
+            const resultadosDiv = document.getElementById('resultados');
+            // Usamos template strings para inyectar los datos de las instancias de JS
+            resultadosDiv.innerHTML = `
+                <div class="resultado-item padre">
+                    <h3>Clase Padre: Vehiculo</h3>
+                    <p><strong>Objeto:</strong> ${miMoto.marca} ${miMoto.modelo}</p>
+                    <p><strong>Método:</strong> ${miMoto.arrancar()}</p>
+                </div>
+
+                <div class="resultado-item hija">
+                    <h3>Clase Hija: CocheElectrico</h3>
+                    <p><strong>Objeto:</strong> ${miCocheElectrico.marca} ${miCocheElectrico.modelo}</p>
+                    <p><strong>Métodos:</strong> ${miCocheElectrico.arrancar()} <br> ${miCocheElectrico.cargar()}</p>
+                </div>
+            `;
+        }
+        mostrarVehiculos();
+    </script>
+</body>
+</html>

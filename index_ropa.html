@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Clase Ropa</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+    <h1>Clase: Ropa </h1>
+    <p>Demostración de una Clase Padre. Define prendas de vestir.</p>
+    
+    <div id="resultados">
+        </div>
+    
+    <script src="clases.js"></script>
+    <script>
+        // Función para mostrar la información de la Ropa
+        function mostrarRopa() {
+            const resultadosDiv = document.getElementById('resultados');
+            // Utilizamos la instancia 'miCamisa' definida en clases.js
+            resultadosDiv.innerHTML = `
+                <div class="resultado-item padre">
+                    <h3>Clase Padre: Ropa</h3>
+                    <p><strong>Objeto:</strong> ${miCamisa.tipo}</p>
+                    <p><strong>Método:</strong> ${miCamisa.vestir()}</p>
+                </div>
+            `;
+        }
+        mostrarRopa();
+    </script>
+</body>
+</html>

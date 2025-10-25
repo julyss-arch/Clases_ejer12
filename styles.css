@@ -1,0 +1,91 @@
+/* --- ESTILOS GENERALES Y MAQUETACIÓN --- */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    padding: 20px;
+}
+
+h1 {
+    color: #0056b3;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+
+/* Contenedor principal de las tarjetas (usar clase para evitar IDs duplicados) */
+.resultados {
+    display: flex;
+    flex-wrap: wrap; /* Permite que las tarjetas salten de línea en pantallas pequeñas */
+    gap: 20px; /* Espacio entre las tarjetas */
+    align-items: flex-start;
+}
+
+/* --- ESTILOS DE LAS TARJETAS DE CLASE --- */
+.resultado-item {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    flex: 1 1 280px; /* flexible y responsivo */
+    max-width: 320px; /* ancho máximo */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s; /* Animación ligera al pasar el ratón */
+    box-sizing: border-box;
+}
+
+.resultado-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.resultado-item h3 {
+    color: #28a745;
+    margin-top: 0;
+    font-size: 1.2em;
+    border-bottom: 1px dashed #eee;
+    padding-bottom: 5px;
+}
+
+/* Estilo para el contenido de las tarjetas */
+.resultado-item p {
+    margin: 5px 0;
+    line-height: 1.4;
+}
+
+.resultado-item strong {
+    font-weight: bold;
+    color: #333;
+}
+
+/* --- ESTILO ESPECÍFICO PARA LA CLASE HIJA (HERENCIA) --- */
+.hija {
+    /* Destaca el ejemplo de herencia */
+    border: 3px solid #dc3545; /* Borde rojo */
+    background-color: #ffeaea;
+}
+
+/* Estilos para las listas de métodos: usar ::before para el emoji */
+.resultado-item ul {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 10px;
+}
+
+.resultado-item li {
+    margin-bottom: 5px;
+    padding-left: 1.2em;
+    position: relative;
+}
+
+.resultado-item li::before {
+    content: "➡️";
+    position: absolute;
+    left: 0;
+}
+
+/* Pequeños ajustes responsivos */
+@media (max-width: 480px) {
+    body { padding: 12px; }
+    .resultado-item { flex-basis: 100%; max-width: 100%; }
+}
